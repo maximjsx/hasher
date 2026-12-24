@@ -50,7 +50,7 @@ if ok {
 ### Install
 
 ```sh
-go get -u salif.eu/go/hasher/cmd/hasher
+go install salif.eu/go/hasher/cmd/hasher@latest
 ```
 
 ### Hash
